@@ -4,16 +4,7 @@
 <head>
     <meta charset="utf-8">
 
-    @php
-    $routeName = Route::currentRouteName();
-    @endphp
-
-    <title>{{ __('seo.' . $routeName . '.title') }}</title>
-
-    <meta name="description"
-        content="{{ __('seo.' . $routeName . '.description') }}">
-
-    <link rel="canonical" href="{{ url()->current() }}">
+    <title>Crvena Stijena</title>
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
@@ -63,7 +54,7 @@
         @elseif((Route::currentRouteName() == 'scientific-team') || (Route::currentRouteName() == 'national-museum') || (Route::currentRouteName() == 'funding-sources'))
         @include('includes.header-about-us')
         @else
-        <!--   @include('includes.header-contact') -->
+      <!--   @include('includes.header-contact') -->
         @endif
 
         @yield('content')
